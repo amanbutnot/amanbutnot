@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm Aman — a passionate developer specializing in Android, backend, and game development.<br>🚀 Currently exploring Kotlin Multiplatform, Ktor, and crafting immersive experiences in Godot.
+A Kotlin-first developer who spends half the time building cool things and the other half wondering why they stopped working
 
 
 ## 🌐 Socials:
