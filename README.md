@@ -1,5 +1,5 @@
 # 💫 About Me:
-A Kotlin-first developer who spends half the time building cool things and the other half wondering why they stopped working
+A Kotlin-first developer who spends half the time building cool things and the other half wondering why they stopped working.
 
 
 
